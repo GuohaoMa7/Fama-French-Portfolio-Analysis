@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          Excess_Return   R-squared:                       0.892
+Model:                            OLS   Adj. R-squared:                  0.892
+Method:                 Least Squares   F-statistic:                     4155.
+Date:                Mon, 27 Apr 2026   Prob (F-statistic):               0.00
+Time:                        07:49:57   Log-Likelihood:                 5736.5
+No. Observations:                1508   AIC:                        -1.147e+04
+Df Residuals:                    1504   BIC:                        -1.144e+04
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0006      0.000      3.970      0.000       0.000       0.001
+Mkt-RF         1.1825      0.011    107.121      0.000       1.161       1.204
+SMB           -0.1185      0.019     -6.093      0.000      -0.157      -0.080
+HML           -0.2151      0.013    -16.597      0.000      -0.240      -0.190
+==============================================================================
+Omnibus:                      117.810   Durbin-Watson:                   2.013
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              514.491
+Skew:                           0.227   Prob(JB):                    1.90e-112
+Kurtosis:                       5.825   Cond. No.                         142.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
