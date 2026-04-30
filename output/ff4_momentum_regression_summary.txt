@@ -1,0 +1,28 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          Excess_Return   R-squared:                       0.893
+Model:                            OLS   Adj. R-squared:                  0.892
+Method:                 Least Squares   F-statistic:                     3128.
+Date:                Wed, 29 Apr 2026   Prob (F-statistic):               0.00
+Time:                        23:14:53   Log-Likelihood:                 5739.7
+No. Observations:                1508   AIC:                        -1.147e+04
+Df Residuals:                    1503   BIC:                        -1.144e+04
+Df Model:                           4                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0006      0.000      4.001      0.000       0.000       0.001
+Mkt-RF         1.1782      0.011    105.692      0.000       1.156       1.200
+SMB           -0.1292      0.020     -6.500      0.000      -0.168      -0.090
+HML           -0.2258      0.014    -16.576      0.000      -0.253      -0.199
+MOM           -0.0298      0.012     -2.512      0.012      -0.053      -0.007
+==============================================================================
+Omnibus:                      119.837   Durbin-Watson:                   2.012
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              533.598
+Skew:                           0.228   Prob(JB):                    1.35e-116
+Kurtosis:                       5.878   Cond. No.                         146.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

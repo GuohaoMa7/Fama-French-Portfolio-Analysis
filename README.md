@@ -70,6 +70,32 @@ The main results are:
 
 The results suggest that the portfolio was highly sensitive to market movements and had a strong tilt toward large-cap growth stocks. The high R-squared value indicates that the Fama-French three-factor model explained most of the variation in the portfolio's excess return.
 
+## Project 1.1 Update: Adding the Momentum Factor
+
+This update extends the original Fama-French Three-Factor model by adding the Momentum factor. The extended model is:
+
+```text
+Excess Return = alpha + beta1(Mkt-RF) + beta2(SMB) + beta3(HML) + beta4(MOM) + error
+```
+
+The original FF3 model has the following results:
+
+- R-squared = 0.892323
+- Adjusted R-squared = 0.892108
+- Alpha = 0.000553
+- Alpha p-value = 0.000075
+
+The FF3 + Momentum model has the following results:
+
+- R-squared = 0.892773
+- Adjusted R-squared = 0.892487
+- Alpha = 0.000556
+- Alpha p-value = 0.000066
+- MOM coefficient = -0.0298
+- MOM p-value = 0.012
+
+Adding Momentum slightly improves model fit. The improvement is statistically meaningful but economically small. The Momentum factor is statistically significant, and the negative MOM coefficient suggests negative momentum exposure. However, the market factor remains the dominant explanatory factor.
+
 ## Visualizations
 
 The project includes three main visualizations:
@@ -108,7 +134,10 @@ Fama_French_Project/
 │   ├── ff3_regression_summary.txt
 │   ├── cumulative_return.png
 │   ├── factor_coefficients.png
-│   └── actual_vs_predicted_excess_return.png
+│   ├── actual_vs_predicted_excess_return.png
+│   ├── ff4_momentum_regression_results.csv
+│   ├── ff4_momentum_regression_summary.txt
+│   └── ff3_vs_ff4_momentum_comparison.csv
 │
 ├── report/
 │   ├── fama_french_project_report.docx
