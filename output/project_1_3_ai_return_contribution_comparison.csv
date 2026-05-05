@@ -1,0 +1,10 @@
+Period,Group,Total Return,Annualized Return,Annualized Volatility
+Full Sample: 2019-2024,Total_Portfolio,5.738093,0.375485,0.260892
+Full Sample: 2019-2024,AI_Related_Group,6.152156,0.389261,0.302319
+Full Sample: 2019-2024,Non_AI_Comparison_Group,4.451604,0.327638,0.272317
+Post-2020: 2020-2024,Total_Portfolio,3.677709,0.362468,0.273908
+Post-2020: 2020-2024,AI_Related_Group,3.65862,0.361352,0.317103
+Post-2020: 2020-2024,Non_AI_Comparison_Group,3.203336,0.333572,0.286866
+AI-Driven Period: 2023-2024,Total_Portfolio,1.594441,0.615331,0.184403
+AI-Driven Period: 2023-2024,AI_Related_Group,2.301561,0.823529,0.239596
+AI-Driven Period: 2023-2024,Non_AI_Comparison_Group,0.73563,0.31961,0.199922
