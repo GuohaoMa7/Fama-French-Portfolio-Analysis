@@ -2,9 +2,15 @@
 
 ## Project Overview
 
-This project applies Fama-French factor models to analyze the return drivers of an equal-weighted U.S. stock portfolio. The portfolio consists of ten large-cap U.S. stocks across technology, financial services, energy, and healthcare sectors.
+I built this project to practice applying regression and factor models to a real portfolio dataset. Instead of only comparing raw returns, I wanted to understand which risk factors helped explain the performance of a simple equal-weighted portfolio of large-cap U.S. stocks.
 
-The goal of this project is to evaluate whether the portfolio generated abnormal excess returns after controlling for common risk factors, including market risk, size, value, momentum, profitability, and investment factors.
+The portfolio includes ten stocks from technology, financial services, energy, and healthcare. The main question I focused on was whether the portfolio still showed abnormal excess returns after controlling for market, size, value, momentum, profitability, and investment factors.
+
+## Why I Built This Project
+
+My interest in this project came from wanting to connect data analysis with finance. I first started with the basic Fama-French Three-Factor model because it gave me a clear way to connect regression analysis with portfolio performance.
+
+After finishing the baseline version, I extended the project in stages by adding Momentum, comparing FF3 with FF5, and then examining whether the post-2020 AI-related market period changed the portfolio's behavior. This staged process helped me understand the project more clearly instead of treating the model as a black box.
 
 ## Stock Universe
 
@@ -59,6 +65,17 @@ R_p - R_f = α + β₁(Mkt-RF) + β₂(SMB) + β₃(HML) + ε
 Ordinary least squares regression is used to estimate the portfolio alpha and factor exposures.
 
 In later project updates, the analysis is extended by adding the Momentum factor and the Fama-French Five-Factor model. Project 1.1 compares FF3 with FF3 + Momentum, while Project 1.2 compares FF3, FF5, and FF3 + Momentum using R-squared, adjusted R-squared, alpha, alpha p-value, AIC, BIC, and factor significance. Project 1.3 further extends the analysis by splitting the sample into full sample, post-2020, and AI-driven periods, and by comparing the return contribution of AI-related stocks with non-AI comparison stocks.
+
+## Project Development Process
+
+This project was developed in several stages:
+
+1. Version 1.0 built the baseline Fama-French Three-Factor model.
+2. Version 1.1 added the Momentum factor and compared FF3 with FF3 + Momentum.
+3. Version 1.2 added the Fama-French Five-Factor model and compared FF3, FF5, and FF3 + Momentum.
+4. Version 1.3 focused on post-2020 and AI-driven market behavior, especially the 2023-2024 period.
+
+I kept each version in a separate notebook so that the development process is easier to follow. This also makes it easier to see how the project moved from a basic factor model into a more research-oriented analysis.
 
 ## Baseline FF3 Key Results
 
@@ -132,7 +149,7 @@ In the FF5 model, the CMA factor is statistically significant, while the RMW fac
 
 In the FF3 + Momentum model, the Momentum factor is statistically significant with a negative coefficient, suggesting negative momentum exposure.
 
-Overall, the FF5 model is the strongest model for explaining the portfolio's excess return during the sample period.
+Based on these comparison metrics, I treated the FF5 model as the strongest specification for this portfolio and sample period. However, this result should still be interpreted together with the portfolio construction, since the sample is concentrated in a small group of large-cap stocks.
 
 ## Project 1.3 Update: Post-2020 AI-Driven Market Analysis
 
@@ -189,7 +206,7 @@ During the AI-driven period, the AI-related group generated a total return of 23
 
 This suggests that the portfolio's strong performance after 2023 was mainly supported by AI-related stocks such as NVDA, MSFT, META, GOOGL, AMZN, and AAPL. However, the AI-related group also had higher annualized volatility, meaning that stronger returns were accompanied by higher risk.
 
-Overall, Project 1.3 shows that the post-2020 and AI-driven market environments changed the portfolio's return behavior. The portfolio became more market-sensitive, more growth-oriented, and more strongly driven by AI-related large-cap technology stocks.
+Based on this comparison, I interpreted the 2023-2024 period as a time when the portfolio depended more heavily on AI-related large-cap technology stocks. The result is useful for understanding this specific portfolio, but it should not be read as a full market-wide conclusion because the AI-related group is manually selected and the portfolio contains only ten stocks.
 
 ## Visualizations
 
@@ -263,6 +280,14 @@ Fama_French_Project/
 - matplotlib
 - statsmodels
 
+## Limitations and Next Steps
+
+This project has several limitations. First, the portfolio includes only ten large-cap U.S. stocks, so the results should not be interpreted as a complete market-level study. Second, the AI-related group is manually defined, which may introduce selection bias. Third, the portfolio is equal-weighted, so it does not fully reflect a market-cap-weighted investment strategy.
+
+In future work, I would like to expand the stock universe, compare equal-weighted and market-cap-weighted portfolios, include benchmark comparisons such as the S&P 500 or Nasdaq-100, and test whether the model results remain stable in different sub-periods.
+
 ## Conclusion
 
-This project demonstrates how factor models can be used to evaluate portfolio performance beyond simple return comparison. By combining Python-based data analysis, portfolio construction, regression modeling, and financial interpretation, the project provides a practical example of quantitative finance analysis.
+Working on this project helped me practice a full data-analysis workflow: collecting financial data, cleaning and merging daily factor data, constructing portfolio returns, estimating regression models, comparing model fit, and interpreting the results in a financial context.
+
+The main result is that the portfolio was strongly explained by market exposure and had a large-cap growth tilt. Adding more factors improved the model in some ways, especially in the FF5 specification. The post-2020 and 2023-2024 analysis also showed that AI-related stocks played a large role in the portfolio's recent performance, although the results are limited by the small and manually selected stock universe.
